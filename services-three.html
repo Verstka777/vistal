@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minista App | Functional Design</title>
+    <link rel="apple-touch-icon" sizes="180x180" href="/vistal/assets/apple-touch-icon.css">
+    <link rel="icon" type="image/png" sizes="32x32" href="/vistal/assets/favicon-32x32.css">
+    <link rel="icon" type="image/png" sizes="16x16" href="/vistal/assets/favicon-16x16.css">
+    <link rel="manifest" href="/vistal/assets/site.css">
+    <script src="/vistal/assets/main.js" type="module"></script>
+    <link rel="stylesheet" href="/vistal/assets/bundle.css">
+  </head>
+  <body>
+    <header class="header is-fixed" data-js-overlay-menu="">
+      <div class="header__inner container">
+        <a class="logo" href="/vistal/" title="Home" aria-label="Home">
+          <img class="logo__image" src="/vistal/assets/images/black-logo.svg" alt="" width="81" height="21" loading="lazy">
+        </a>
+        <div class="header__actions">
+          <dialog class="header__overlay-menu-dialog" data-js-overlay-menu-dialog="true">
+            <nav class="header__menu">
+              <ul class="header__list">
+                <li class="header__item">
+                  <a href="/vistal/" class="header__link">Home</a>
+                </li>
+                <li class="header__item">
+                  <a href="/vistal/projects" class="header__link">Projects</a>
+                </li>
+                <li class="header__item">
+                  <a href="/vistal/services" class="header__link">Services</a>
+                </li>
+                <li class="header__item">
+                  <a href="/vistal/about" class="header__link">About Us</a>
+                </li>
+                <li class="header__item header__item-last" data-js-overlay-menu-pages="">
+                  <a class="header__link">Pages<div class="header__arrow"><span class="icon header__arrow-down icon--arrow-down">
+                        <svg fill="currentColor" stroke="none">
+                          <use href="/vistal/assets/images/icons.svg#arrow-down"></use>
+                        </svg>
+                      </span></div>
+                  </a>
+                  <dialog class="header__dialog" data-js-overlay-menu-mini-dialog="">
+                    <a href="/vistal/" class="header__links">Home</a>
+                    <a href="/vistal/projects" class="header__links">Projects</a>
+                    <a href="/vistal/contact" class="header__links">Contact</a>
+                  </dialog>
+                </li>
+              </ul>
+            </nav>
+          </dialog>
+          <a class="button hidden-mobile" href="/vistal/contact"><span class="button__label">Contact us</span></a>
+          <button class="burger-button header__burger-button visible-tablet" type="button" aria-label="Open menu" title="Open menu" data-js-overlay-menu-burger-button="">
+            <div class="burger-button__line burger-button__line--1"></div>
+            <div class="burger-button__line burger-button__line--2"></div>
+            <div class="burger-button__line burger-button__line--3"></div>
+          </button>
+        </div>
+      </div>
+    </header>
+    <main class="content">
+      <section class="teams-hero" aria-labelledby="interior-design-title">
+        <div class="teams-hero__inner container">
+          <div class="teams-hero__body">
+            <div class="teams-hero__block-top">
+              <p class="description">services</p>
+              <h1 class="teams-hero__title" id="interior-design-title">Interior design</h1>
+              <p class="teams-hero__paragraph">Functional design organizes the project to meet its use objectives.</p>
+            </div>
+            <div class="teams-hero__block-bottom">
+              <div class="teams-hero__descriptions"></div>
+              <a class="button teams-hero__button button--with-icon" href="/vistal/contact"><span class="button__label">Contact</span>
+                <div class="button__circle button__circle-black"><span class="icon button__icon icon--16">
+                    <svg fill="none" stroke="currentColor">
+                      <use href="/vistal/assets/images/icons.svg#black-arrow-right"></use>
+                    </svg>
+                  </span></div>
+              </a>
+            </div>
+          </div>
+          <div class="teams-hero__wrapper">
+            <img srcset="/vistal/assets/images/interior-design-hero-image-320x410.jpg 320w, /vistal/assets/images/interior-design-hero-image-400x512.jpg 400w, /vistal/assets/images/interior-design-hero-image-560x718.jpg 560w" src="/vistal/assets/images/interior-design-hero-image-560x718.jpg" sizes="(min-width: 560px) 560px, 100vw" width="560" height="718" alt decoding="async" loading="lazy" class="teams-hero__image">
+          </div>
+        </div>
+      </section>
+      <section class="services-yellow-block" aria-labelledby="interior-design-yellow-block">
+        <div class="services-yellow-block__inner container">
+          <div class="services-yellow-block__body">
+            <h2 class="services-yellow-block__title visually-hidden" id="interior-design-yellow-block"></h2>
+            <p class="description services-yellow-block__description">About Services</p>
+            <div class="services-yellow-block__wrapper">
+              <img srcset="/vistal/assets/images/services-yellow-block-pages-one-294x299.jpg 294w" src="/vistal/assets/images/services-yellow-block-pages-one-294x299.jpg" sizes="(min-width: 294px) 294px, 100vw" width="293" height="298" alt decoding="async" loading="lazy" class="services-yellow-block__image">
+            </div>
+          </div>
+          <div class="services-yellow-block__info">
+            <p class="services-yellow-block__paragraph h3">Our design process is built around function, clarity, and timeless visual appeal. We transform interiors into practical, comfortable, and inspiring spaces where every element supports your lifestyle and daily needs.</p>
+            <p class="services-yellow-block__paragraph h3">By combining space planning, material selection, lighting strategy, and custom solutions, we deliver interiors that feel organized, modern, and personal — designed to improve the way you experience your home, office, or commercial space.</p>
+          </div>
+        </div>
+      </section>
+      <section class="services-pages-functional" aria-labelledby="services-pages-functional-title">
+        <div class="services-pages-functional__inner container">
+          <div class="services-pages-functional__block">
+            <p class="description">includes</p>
+            <h2 class="services-pages-functional__title h3" id="services-pages-functional-title">Our functional design services include:</h2>
+          </div>
+          <div class="services-pages-functional__body">
+            <div class="services-functional-card">
+              <div class="services-functional-card__wrapper"><span class="icon services-functional-card__icon">
+                  <svg fill="currentColor" stroke="none">
+                    <use href="/vistal/assets/images/icons.svg#yellow-mark"></use>
+                  </svg>
+                </span></div>
+              <p class="services-functional-card__description">Material &amp; Finishing Selection</p>
+            </div>
+            <div class="services-functional-card">
+              <div class="services-functional-card__wrapper"><span class="icon services-functional-card__icon">
+                  <svg fill="currentColor" stroke="none">
+                    <use href="/vistal/assets/images/icons.svg#yellow-mark"></use>
+                  </svg>
+                </span></div>
+              <p class="services-functional-card__description">Space Planning &amp; Layout Optimization</p>
+            </div>
+            <div class="services-functional-card">
+              <div class="services-functional-card__wrapper"><span class="icon services-functional-card__icon">
+                  <svg fill="currentColor" stroke="none">
+                    <use href="/vistal/assets/images/icons.svg#yellow-mark"></use>
+                  </svg>
+                </span></div>
+              <p class="services-functional-card__description">Smart Storage Integration</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="services" aria-labelledby="about-title">
+        <div class="services__inner container">
+          <div class="services__header">
+            <p class="description services__description description--white" data-js-services="">Services</p>
+            <h2 class="services__title" id="about-title" data-js-services="">Seamless property solutions <span class="services__yellow">tailored</span> for you.</h2>
+            <a class="button services__button button--white-is-big button--with-icon" href="/services" data-js-services=""><span class="button__label">Learn More</span>
+              <div class="button__circle"><span class="icon button__icon icon--16">
+                  <svg fill="none" stroke="currentColor">
+                    <use href="/vistal/assets/images/icons.svg#yellow-arrow-right"></use>
+                  </svg>
+                </span></div>
+            </a>
+          </div>
+          <a class="property property-0" href="/vistal/services-one" data-js-services="">
+            <div class="property__body">
+              <h3 class="property__title">Functional design</h3>
+              <div class="property__block">
+                <p class="property__description">Functional design organizes the project to meet its use objectives.</p>
+                <p class="property__label">Learn more</p>
+              </div>
+            </div>
+          </a>
+          <a class="property property-1" href="/vistal/services-two" data-js-services="">
+            <div class="property__body">
+              <h3 class="property__title">Renovation of spaces</h3>
+              <div class="property__block">
+                <p class="property__description">Updating existing areas to improve their functionality, aesthetics and comfort.</p>
+                <p class="property__label">Learn more</p>
+              </div>
+            </div>
+          </a>
+          <a class="property property-2" href="/vistal/services-three" data-js-services="">
+            <div class="property__body">
+              <h3 class="property__title">Interior design</h3>
+              <div class="property__block">
+                <p class="property__description">The interior design combines aesthetics and functionality to improve user comfort.</p>
+                <p class="property__label">Learn more</p>
+              </div>
+            </div>
+          </a>
+        </div>
+      </section>
+      <section class="consultation" aria-labelledby="consultation-title" data-js-consultation-block="">
+        <div class="consultation__inner container">
+          <p class="description consultation__description" data-js-consultation="">Get started</p>
+          <div class="consultation__body">
+            <div class="consultation__block">
+              <h2 class="consultation__title h1" data-js-consultation="">Schedule a free consultation</h2>
+              <p class="consultation__paragraph" data-js-consultation="">We craft inspiring spaces that blend cutting-edge design with enduring functionality, turning your vision into reality.</p>
+            </div>
+            <a class="button consultation__button button--white-is-big button--with-icon" href="/" data-js-consultation=""><span class="button__label">Get started</span>
+              <div class="button__circle"><span class="icon button__icon icon--16">
+                  <svg fill="none" stroke="currentColor">
+                    <use href="/vistal/assets/images/icons.svg#yellow-arrow-right"></use>
+                  </svg>
+                </span></div>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="footer">
+      <div class="footer__inner container">
+        <div class="footer__body">
+          <div class="footer__block">
+            <a class="logo" href="/vistal/" title="Home" aria-label="Home">
+              <img class="logo__image" src="/vistal/assets/images/logo.svg" alt="" width="81" height="21" loading="lazy">
+            </a>
+            <p class="footer__description">Bring your architectural projects to life with a template that puts your work front and center.</p>
+          </div>
+          <nav class="footer__menu">
+            <div class="footer__menu-column">
+              <ul class="footer__menu-list">
+                <li class="footer__menu-item">
+                  <a href="/vistal/" class="footer__menu-link">Home</a>
+                </li>
+                <li class="footer__menu-item">
+                  <a href="/vistal/services" class="footer__menu-link">Services</a>
+                </li>
+                <li class="footer__menu-item">
+                  <a href="/vistal/about" class="footer__menu-link">About Us</a>
+                </li>
+              </ul>
+            </div>
+            <div class="footer__menu-column">
+              <ul class="footer__menu-list">
+                <li class="footer__menu-item">
+                  <a href="/vistal/case-study" class="footer__menu-link">Case study</a>
+                </li>
+                <li class="footer__menu-item">
+                  <a href="/vistal/inner-case" class="footer__menu-link">Inner case study</a>
+                </li>
+              </ul>
+            </div>
+            <div class="footer__menu-column">
+              <ul class="footer__menu-list">
+                <li class="footer__menu-item">
+                  <a href="/vistal/contact" class="footer__menu-link">Contact</a>
+                </li>
+                <li class="footer__menu-item">
+                  <a href="/vistal/product" class="footer__menu-link">Product</a>
+                </li>
+                <li class="footer__menu-item">
+                  <a href="/vistal/categories" class="footer__menu-link">Categories</a>
+                </li>
+              </ul>
+            </div>
+            <div class="footer__menu-column">
+              <ul class="footer__menu-list">
+                <li class="footer__menu-item">
+                  <a href="/vistal/blogs" class="footer__menu-link">Blogs</a>
+                </li>
+                <li class="footer__menu-item">
+                  <a href="/vistal/internal-blog" class="footer__menu-link">Internal blog</a>
+                </li>
+              </ul>
+            </div>
+          </nav>
+        </div>
+        <div class="footer__wrapper">
+          <img srcset="/vistal/assets/images/footer-image-320x93.png 320w, /vistal/assets/images/footer-image-400x116.png 400w, /vistal/assets/images/footer-image-640x186.png 640w, /vistal/assets/images/footer-image-800x232.png 800w, /vistal/assets/images/footer-image-1024x297.png 1024w, /vistal/assets/images/footer-image-1280x371.png 1280w, /vistal/assets/images/footer-image-1297x371.png 1297w" src="/vistal/assets/images/footer-image-1297x371.png" sizes="(min-width: 1297px) 1297px, 100vw" width="1320" height="383" alt decoding="async" loading="lazy" class="footer__image">
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
